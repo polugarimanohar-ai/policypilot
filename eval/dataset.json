@@ -1,0 +1,30 @@
+{
+  "answerable": [
+    {"q": "How many vacation days do I get each year?", "evidence": "24 days of paid annual leave", "source": "leave_policy.md"},
+    {"q": "Can I carry over unused holiday?", "evidence": "up to 5 unused days", "source": "leave_policy.md"},
+    {"q": "When do I need a doctor's note for being sick?", "evidence": "medical certificate is required", "source": "leave_policy.md"},
+    {"q": "How long is parental leave for the second caregiver?", "evidence": "Secondary caregivers receive 6 weeks", "source": "leave_policy.md"},
+    {"q": "How many public holidays are there?", "evidence": "12 public holidays", "source": "leave_policy.md"},
+    {"q": "What hours do I have to be online when working from home?", "evidence": "10:00 to 16:00", "source": "remote_work.md"},
+    {"q": "How much money do I get to set up my home office?", "evidence": "stipend of $400", "source": "remote_work.md"},
+    {"q": "Can I work from another country?", "evidence": "up to 20 working days", "source": "remote_work.md"},
+    {"q": "When am I allowed to start working remotely?", "evidence": "90-day probation", "source": "remote_work.md"},
+    {"q": "What internet costs does the company cover for remote staff?", "evidence": "capped at $50 per month", "source": "remote_work.md"},
+    {"q": "What is the hotel spending limit in big cities?", "evidence": "$180 per night", "source": "expense_policy.md"},
+    {"q": "Can I expense alcohol?", "evidence": "Alcohol is not reimbursable", "source": "expense_policy.md"},
+    {"q": "How soon must I file an expense report?", "evidence": "within 30 days", "source": "expense_policy.md"},
+    {"q": "Who must approve a $3,000 expense?", "evidence": "need director approval", "source": "expense_policy.md"},
+    {"q": "How long until I get my money back for approved expenses?", "evidence": "within 10 business days", "source": "expense_policy.md"},
+    {"q": "How long does my password need to be?", "evidence": "at least 14 characters", "source": "it_security.md"},
+    {"q": "Where is 2FA required?", "evidence": "mandatory for email, VPN and the code repository", "source": "it_security.md"},
+    {"q": "I lost my laptop, what should I do?", "evidence": "within 1 hour", "source": "it_security.md"},
+    {"q": "How do I report a phishing email?", "evidence": "Report Phish button", "source": "it_security.md"},
+    {"q": "How do I get new software installed?", "evidence": "approved catalog", "source": "it_security.md"}
+  ],
+  "unanswerable": [
+    "What is the capital of France?",
+    "Who won the football world cup in 2022?",
+    "What is the company stock price today?",
+    "Recommend a good pasta recipe"
+  ]
+}

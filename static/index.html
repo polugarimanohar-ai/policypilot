@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PolicyPilot</title>
+  <meta name="description" content="Ask questions about your company policies and see exactly which passages the answer came from.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 28 28" aria-hidden="true">
+        <rect width="28" height="28" rx="7" fill="currentColor"/>
+        <path d="M8.5 6.5h8l3 3v12h-11z" fill="none" stroke="var(--paper)" stroke-width="1.6" stroke-linejoin="round"/>
+        <rect x="10.5" y="12" width="7" height="3" rx="1" fill="var(--hl)"/>
+        <path d="M10.5 18.5h5" stroke="var(--paper)" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      <span>PolicyPilot</span>
+    </div>
+    <div class="status" id="status" aria-live="polite"></div>
+    <button type="button" class="link" id="reset" hidden>New conversation</button>
+  </header>
+
+  <main class="layout">
+    <section class="chat" aria-label="Conversation">
+      <div class="stream" id="stream" role="log" aria-live="polite">
+        <div class="empty" id="empty">
+          <h1>What do you want to know?</h1>
+          <p>Answers come only from your documents. Every answer shows the passage it was taken from.</p>
+          <div class="index" id="index" role="list"></div>
+        </div>
+      </div>
+
+      <form class="composer" id="composer" autocomplete="off">
+        <div class="composer-box">
+          <label class="sr" for="q">Your question</label>
+          <textarea id="q" rows="1" maxlength="500" placeholder="Ask about leave, remote work, expenses or IT security"></textarea>
+          <button type="submit" class="send" id="send" disabled>Ask</button>
+        </div>
+        <p class="hint"><span>Enter to send, Shift+Enter for a new line</span><span id="count" hidden></span></p>
+      </form>
+    </section>
+
+    <aside class="evidence" id="evidence" aria-label="Evidence">
+      <div class="evidence-top">
+        <h2>Evidence</h2>
+        <button type="button" class="link sheet-close" id="close-evidence">Close</button>
+      </div>
+      <div id="evidence-body"></div>
+    </aside>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
