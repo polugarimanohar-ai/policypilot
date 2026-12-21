@@ -223,8 +223,7 @@ I'm **Polugari Manohar**, an AI/ML engineer focused on Generative AI and LLM app
 | | |
 |---|---|
 | Portfolio | [polugarimanohar-ai.github.io](https://polugarimanohar-ai.github.io/) |
-| LinkedIn | [linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/YOUR_LINKEDIN) |
-| Email | your.email@example.com |
+| Email | polugarimanohar8@gmail.com |
 
 ## License
 
